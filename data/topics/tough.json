@@ -1,0 +1,165 @@
+[
+  {
+    "id": "3ff6f20c-5b42-4c01-a7e3-2e314e05748c",
+    "pattern": "Bitmask DP",
+    "difficulty": "Tough",
+    "topicName": "Bitmask Dynamic Programming",
+    "canonicalLink": "/tough/dp/bitmask",
+    "sectionName": "Advanced DP",
+    "level": "Tough",
+    "tags": [
+      "dynamic-programming",
+      "bitmask-dp",
+      "state-compression",
+      "subset-dp",
+      "exponential-dp",
+      "combinatorial-optimization",
+      "advanced-techniques"
+    ]
+  },
+  {
+    "id": "ba3da273-4036-487d-aca4-0cd74326bf14",
+    "pattern": "DP on Trees",
+    "difficulty": "Tough",
+    "topicName": "Tree-based DP",
+    "canonicalLink": "/tough/dp/trees",
+    "sectionName": "Advanced DP",
+    "level": "Tough",
+    "tags": [
+      "dynamic-programming",
+      "tree-dp",
+      "dfs",
+      "post-order-dp",
+      "subtree-computation",
+      "graph-theory",
+      "advanced-techniques"
+    ]
+  },
+  {
+    "id": "fccce9a3-0a13-454f-9bbb-7113f48653fe",
+    "pattern": "Interval DP",
+    "difficulty": "Tough",
+    "topicName": "Interval DP Techniques",
+    "canonicalLink": "/tough/dp/interval",
+    "sectionName": "Advanced DP",
+    "level": "Tough",
+    "tags": [
+      "dynamic-programming",
+      "interval-dp",
+      "partitioning",
+      "range-dp",
+      "optimal-substructure",
+      "advanced-dp"
+    ]
+  },
+
+  {
+    "id": "1676ef55-46df-4ed5-a855-6f2d9d547435",
+    "pattern": "Segment Tree",
+    "difficulty": "Tough",
+    "topicName": "Range Sum Queries (Segment Tree)",
+    "canonicalLink": "/tough/range/segment-tree",
+    "sectionName": "Segment Tree / Fenwick Tree",
+    "level": "Tough",
+    "tags": [
+      "segment-tree",
+      "range-queries",
+      "range-sum",
+      "tree-data-structures",
+      "divide-and-conquer",
+      "lazy-free"
+    ]
+  },
+  {
+    "id": "d8e8cf90-dc06-4bfd-8e33-35dc20dc995d",
+    "pattern": "Lazy Propagation",
+    "difficulty": "Tough",
+    "topicName": "Lazy Propagation Basics",
+    "canonicalLink": "/tough/range/lazy-propagation",
+    "sectionName": "Segment Tree / Fenwick Tree",
+    "level": "Tough",
+    "tags": [
+      "segment-tree",
+      "lazy-propagation",
+      "range-update",
+      "range-query",
+      "tree-data-structures",
+      "advanced-range-queries"
+    ]
+  },
+
+  {
+    "id": "f2a79962-4927-4e96-95f3-0b1c1646b1bd",
+    "pattern": "N-Queens",
+    "difficulty": "Tough",
+    "topicName": "N-Queens Solver",
+    "canonicalLink": "/tough/backtracking/n-queens",
+    "sectionName": "Hard Backtracking",
+    "level": "Tough",
+    "tags": [
+      "backtracking",
+      "n-queens",
+      "constraint-satisfaction",
+      "dfs-search",
+      "chessboard",
+      "pruning",
+      "search-space-elimination"
+    ]
+  },
+  {
+    "id": "2efbcd1e-a7d5-46a0-bd2d-9fe4b660cd57",
+    "pattern": "Sudoku Solver",
+    "difficulty": "Tough",
+    "topicName": "Sudoku Solver",
+    "canonicalLink": "/tough/backtracking/sudoku",
+    "sectionName": "Hard Backtracking",
+    "level": "Tough",
+    "tags": [
+      "backtracking",
+      "sudoku",
+      "constraint-propagation",
+      "dfs",
+      "grid-search",
+      "advanced-pruning"
+    ]
+  },
+
+  {
+    "id": "c6617a9d-cb16-438e-b7d3-2a222a612fa5",
+    "pattern": "Union-Find Advanced",
+    "difficulty": "Tough",
+    "topicName": "Union-Find Advanced Applications",
+    "canonicalLink": "/tough/graphs/union-find-advanced",
+    "sectionName": "Advanced Graphs",
+    "level": "Tough",
+    "tags": [
+      "union-find",
+      "disjoint-set",
+      "path-compression",
+      "union-by-rank",
+      "graph-components",
+      "cycle-detection",
+      "advanced-disjoint-set"
+    ]
+  },
+  {
+    "id": "2ce88169-e223-452c-b807-3b6c758ba4b4",
+    "pattern": "Tarjan Algorithms",
+    "difficulty": "Tough",
+    "topicName": "Bridges & Articulation Points (Tarjan)",
+    "canonicalLink": "/tough/graphs/tarjan",
+    "sectionName": "Advanced Graphs",
+    "level": "Tough",
+    "tags": [
+      "graphs",
+      "tarjan",
+      "bridges",
+      "articulation-points",
+      "low-link-values",
+      "dfs",
+      "graph-theory",
+      "cut-vertices",
+      "edge-critical-structures"
+    ]
+  }
+]

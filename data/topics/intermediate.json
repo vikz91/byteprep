@@ -1,0 +1,264 @@
+[
+  {
+    "id": "b8c692b9-8ff6-4af6-92f7-e5aee7d82cb1",
+    "pattern": "Fixed Window",
+    "difficulty": "Intermediate",
+    "topicName": "Fixed Window Techniques",
+    "canonicalLink": "/intermediate/sliding-window/fixed-window",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "fixed-window",
+      "array-processing",
+      "window-technique",
+      "optimization",
+      "intermediate-pattern"
+    ]
+  },
+  {
+    "id": "9538ed0c-e0ed-40a6-9c4e-d83be71005b2",
+    "pattern": "Variable Window",
+    "difficulty": "Intermediate",
+    "topicName": "Variable Window Techniques",
+    "canonicalLink": "/intermediate/sliding-window/variable-window",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "variable-window",
+      "expand-contract-window",
+      "frequency-tracking",
+      "string-processing",
+      "intermediate-pattern"
+    ]
+  },
+  {
+    "id": "a921e609-b94b-4c3b-bfae-b50f8770a21a",
+    "pattern": "Substring Window Problems",
+    "difficulty": "Intermediate",
+    "topicName": "Longest / Shortest Substring Window Problems",
+    "canonicalLink": "/intermediate/sliding-window/substring-problems",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "substring-problems",
+      "longest-substring",
+      "shortest-substring",
+      "two-pointer-window",
+      "frequency-maps",
+      "intermediate-pattern"
+    ]
+  },
+
+  {
+    "id": "2f79bb90-3616-4b9d-bfe6-4762191bbc7a",
+    "pattern": "BS on Sorted",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search on Sorted Arrays",
+    "canonicalLink": "/intermediate/binary-search/on-sorted",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "sorted-arrays",
+      "divide-and-conquer",
+      "array-search",
+      "algorithm-basics"
+    ]
+  },
+  {
+    "id": "cc1843a2-22c3-4bfe-9c88-21f38cd0e4b1",
+    "pattern": "BS on Answer",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search on the Answer Space",
+    "canonicalLink": "/intermediate/binary-search/on-answer",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "answer-space-search",
+      "monotonic-functions",
+      "decision-problems",
+      "optimization"
+    ]
+  },
+  {
+    "id": "02fa8500-8f64-4db7-86bb-587266b62fb6",
+    "pattern": "BS Rotated Arrays",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search on Rotated Sorted Arrays",
+    "canonicalLink": "/intermediate/binary-search/rotated",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "rotated-array",
+      "pivot-detection",
+      "divide-and-conquer",
+      "intermediate-array-search"
+    ]
+  },
+  {
+    "id": "6dfa4706-bc38-44d6-b5c6-c91baf2f0885",
+    "pattern": "BS Boundary",
+    "difficulty": "Intermediate",
+    "topicName": "Boundary Search Techniques",
+    "canonicalLink": "/intermediate/binary-search/boundary",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "lower-bound",
+      "upper-bound",
+      "boundary-search",
+      "sorted-structure"
+    ]
+  },
+
+  {
+    "id": "00b0c91b-77a2-4f05-a99e-c63c8b4f43a4",
+    "pattern": "DFS Traversal",
+    "difficulty": "Intermediate",
+    "topicName": "Tree DFS Traversal Patterns",
+    "canonicalLink": "/intermediate/trees/dfs",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": [
+      "trees",
+      "dfs",
+      "recursive-traversal",
+      "depth-first-search",
+      "tree-processing"
+    ]
+  },
+  {
+    "id": "ac2156a7-e2c7-4a1b-88c6-95f1093291e7",
+    "pattern": "BFS Traversal",
+    "difficulty": "Intermediate",
+    "topicName": "Tree BFS Traversal Patterns",
+    "canonicalLink": "/intermediate/trees/bfs",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": [
+      "trees",
+      "bfs",
+      "level-order-traversal",
+      "queue-processing",
+      "breadth-first-search"
+    ]
+  },
+  {
+    "id": "b03d1e7f-365a-4ad2-8f5c-a44c5e67dff0",
+    "pattern": "Depth/Height",
+    "difficulty": "Intermediate",
+    "topicName": "Computing Depth and Height in Trees",
+    "canonicalLink": "/intermediate/trees/depth-height",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": ["trees", "depth", "height", "dfs", "recursion", "tree-properties"]
+  },
+  {
+    "id": "3f7febea-2fa5-40c8-8403-7cb8cf8ad6d3",
+    "pattern": "Path Sum",
+    "difficulty": "Intermediate",
+    "topicName": "Path Sum Basics",
+    "canonicalLink": "/intermediate/trees/path-sum",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": [
+      "path-sum",
+      "trees",
+      "dfs",
+      "recursion",
+      "root-to-leaf",
+      "tree-accumulation"
+    ]
+  },
+
+  {
+    "id": "6263c75a-7c0d-4c29-bdd4-9a346489619b",
+    "pattern": "BFS Shortest Path",
+    "difficulty": "Intermediate",
+    "topicName": "Graph BFS Shortest Path",
+    "canonicalLink": "/intermediate/graphs/bfs-shortest-path",
+    "sectionName": "Graphs Intro",
+    "level": "Intermediate",
+    "tags": [
+      "graphs",
+      "bfs",
+      "shortest-path",
+      "unweighted-graphs",
+      "queue-processing",
+      "graph-traversal"
+    ]
+  },
+  {
+    "id": "67141cb1-2c29-4da0-8cbf-52a47f8b4238",
+    "pattern": "DFS Components",
+    "difficulty": "Intermediate",
+    "topicName": "DFS Connected Components",
+    "canonicalLink": "/intermediate/graphs/dfs-components",
+    "sectionName": "Graphs Intro",
+    "level": "Intermediate",
+    "tags": [
+      "graphs",
+      "dfs",
+      "connected-components",
+      "graph-search",
+      "component-labeling"
+    ]
+  },
+  {
+    "id": "e29267b1-3e96-4a1f-af24-61b500eff179",
+    "pattern": "Adjacency List Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Adjacency List Design & Patterns",
+    "canonicalLink": "/intermediate/graphs/adjacency-list",
+    "sectionName": "Graphs Intro",
+    "level": "Intermediate",
+    "tags": [
+      "graphs",
+      "adjacency-list",
+      "graph-representation",
+      "graph-modeling",
+      "graph-basics"
+    ]
+  },
+
+  {
+    "id": "105cd899-1303-4a46-a6b1-aba22ad9d45d",
+    "pattern": "K-Largest / K-Smallest",
+    "difficulty": "Intermediate",
+    "topicName": "K-Largest and K-Smallest Patterns",
+    "canonicalLink": "/intermediate/heaps/k-largest-smallest",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "heap",
+      "priority-queue",
+      "k-largest",
+      "k-smallest",
+      "selection-optimization",
+      "min-heap",
+      "max-heap"
+    ]
+  },
+  {
+    "id": "46d116cf-c16f-4af2-a4cc-6a444f5f603d",
+    "pattern": "Priority Scheduling",
+    "difficulty": "Intermediate",
+    "topicName": "Priority Task Scheduling",
+    "canonicalLink": "/intermediate/heaps/priority-scheduling",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "heap",
+      "priority-queue",
+      "task-scheduling",
+      "greedy-optimization",
+      "time-management"
+    ]
+  }
+]
