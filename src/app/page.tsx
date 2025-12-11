@@ -1,8 +1,6 @@
-import Link from "next/link";
 import { getTopicsByDifficultyAndSection } from "@/app/api/server-data";
-import { Button } from "@/components/ui/button";
-import { BookOpen } from "lucide-react";
 import { TopicTree } from "@/components/home/TopicTree";
+import { Logo } from "@/components/ui/Logo";
 
 const DIFFICULTY_ORDER = ["Easy", "Intermediate", "Hard", "Tough"];
 
@@ -11,13 +9,10 @@ export default function Home() {
   const topicsByDifficulty = getTopicsByDifficultyAndSection();
 
   return (
-    <div className="min-h-screen bg-background p-4 pb-20">
+    <div className="min-h-screen bg-background p-4 pb-20 pt-1">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-8 mt-8">
-          <h1 className="text-4xl font-bold mb-2">bytePrep</h1>
-          <p className="text-muted-foreground text-lg">
-            Learn Data Structures & Algorithms in byte-sized screens
-          </p>
+        <div className="text-center mb-6 mt-4">
+          <Logo size="lg" />
         </div>
 
         <TopicTree
