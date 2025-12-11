@@ -23,32 +23,99 @@ let topicsCache: {
  * Load all content from content.ndjson
  */
 function loadContent(): ContentItem[] {
-  if (!contentCache) {
+  // If cache is null or empty array, try to load
+  // This handles the case where initial load failed and set cache to []
+  if (!contentCache || contentCache.length === 0) {
+    // Reset cache to null to allow retry if it was empty
+    if (contentCache && contentCache.length === 0) {
+      console.warn(
+        "[loadContent] Cache was empty, resetting and retrying load..."
+      );
+      contentCache = null;
+    }
+
     try {
       const filePath = join(process.cwd(), "data", "content.ndjson");
+      console.log(`[loadContent] Attempting to load from: ${filePath}`);
+
       const fileContent = readFileSync(filePath, "utf-8");
+      console.log({ fileContent });
+      console.log(
+        `[loadContent] File read successfully, size: ${fileContent.length} bytes`
+      );
+
       const lines = fileContent.split("\n").filter((line) => line.trim());
+      console.log(`[loadContent] Found ${lines.length} non-empty lines`);
+
+      if (lines.length === 0) {
+        console.warn("[loadContent] WARNING: No lines found in file!");
+        contentCache = [];
+        return contentCache;
+      }
 
       contentCache = lines.map((line, index) => {
         try {
-          return JSON.parse(line) as ContentItem;
+          const parsed = JSON.parse(line) as ContentItem;
+          // Verify required fields
+          if (!parsed.id || !parsed.canonicalLink) {
+            console.warn(
+              `[loadContent] Line ${
+                index + 1
+              } missing required fields (id or canonicalLink)`
+            );
+          }
+          return parsed;
         } catch (error) {
           console.error(
-            `Error parsing line ${index + 1} in content.ndjson:`,
+            `[loadContent] Error parsing line ${index + 1} in content.ndjson:`,
             error
           );
           console.error(
-            `Line ${index + 1} preview: ${line.substring(0, 100)}...`
+            `[loadContent] Line ${index + 1} preview: ${line.substring(
+              0,
+              200
+            )}...`
           );
           throw error;
         }
       });
 
-      console.log(`Loaded ${contentCache.length} content items`);
+      console.log(
+        `[loadContent] Successfully loaded ${contentCache.length} content items`
+      );
+
+      // Log sample of loaded content for verification
+      if (contentCache.length > 0) {
+        const sample = contentCache[0];
+        console.log(`[loadContent] Sample content item:`, {
+          id: sample.id,
+          pattern: sample.pattern,
+          difficulty: sample.difficulty,
+          canonicalLink: sample.canonicalLink,
+          sectionName: sample.sectionName,
+        });
+      } else {
+        console.error(
+          "[loadContent] ERROR: Parsed 0 items from file! Check file format."
+        );
+      }
     } catch (error) {
-      console.error("Error loading content.ndjson:", error);
-      contentCache = [];
+      console.error("[loadContent] Error loading content.ndjson:", error);
+      if (error instanceof Error) {
+        console.error("[loadContent] Error details:", {
+          message: error.message,
+          stack: error.stack,
+        });
+      }
+      // Set to empty array only if we haven't tried before
+      if (!contentCache) {
+        contentCache = [];
+      }
     }
+  } else {
+    console.log(
+      `[loadContent] Using cached content (${contentCache.length} items)`
+    );
   }
   return contentCache;
 }
@@ -97,9 +164,17 @@ function loadTopics(): IDifficltyTopicMap {
 
 /**
  * Initialize data on module load
+ * Note: Errors during initialization are logged but don't prevent module loading
  */
-loadContent();
-loadTopics();
+try {
+  loadContent();
+  loadTopics();
+} catch (error) {
+  console.error(
+    "[server-data] Error during module initialization:",
+    error instanceof Error ? error.message : error
+  );
+}
 
 /**
  * Get all content items
@@ -123,9 +198,30 @@ export function getContentByCanonicalLink(
   canonicalLink: string
 ): ContentItem | null {
   const allContent = getAllContent();
-  return (
-    allContent.find((item) => item.canonicalLink === canonicalLink) || null
+  console.log(
+    `[getContentByCanonicalLink] Searching for: ${canonicalLink}, Total items: ${allContent.length}`
   );
+
+  const result = allContent.find(
+    (item) => item.canonicalLink === canonicalLink
+  );
+
+  if (!result) {
+    console.log(`[getContentByCanonicalLink] Not found: ${canonicalLink}`);
+    // Log first few canonical links for debugging
+    if (allContent.length > 0) {
+      console.log(
+        `[getContentByCanonicalLink] Sample available links:`,
+        allContent.slice(0, 5).map((item) => item.canonicalLink)
+      );
+    }
+  } else {
+    console.log(
+      `[getContentByCanonicalLink] Found: ${result.topicName} (${result.id})`
+    );
+  }
+
+  return result || null;
 }
 
 /**
@@ -138,7 +234,39 @@ export function getContentByPath(
 ): ContentItem | null {
   const normalizedDifficulty = difficulty.toLowerCase();
   const canonicalLink = `/${normalizedDifficulty}/${sectionSlug}/${patternSlug}`;
+  console.log(
+    `[getContentByPath] Input: difficulty="${difficulty}", section="${sectionSlug}", pattern="${patternSlug}"`
+  );
+  console.log(`[getContentByPath] Constructed canonicalLink: ${canonicalLink}`);
   return getContentByCanonicalLink(canonicalLink);
+}
+
+/**
+ * Get content by difficulty, sectionName, and topic (returns first match)
+ */
+export function getContentByParams(
+  difficulty: string,
+  sectionName: string,
+  topic: string
+): ContentItem | null {
+  const allContent = getAllContent();
+
+  // Normalize difficulty for case-insensitive comparison
+  const normalizedDifficulty = difficulty.trim();
+
+  // Find first matching content item
+  const match = allContent.find((item) => {
+    const difficultyMatch =
+      item.difficulty.toLowerCase() === normalizedDifficulty.toLowerCase();
+    const sectionMatch = item.sectionName === sectionName;
+    const topicMatch =
+      item.topicName.toLowerCase() === topic.toLowerCase() ||
+      item.pattern.toLowerCase() === topic.toLowerCase();
+
+    return difficultyMatch && sectionMatch && topicMatch;
+  });
+
+  return match || null;
 }
 
 /**
@@ -214,4 +342,37 @@ export function getTopicsByDifficultyAndSection(): Map<
   );
 
   return grouped;
+}
+
+/**
+ * Verification function to check if content is loaded properly
+ * Call this to debug content loading issues
+ */
+export function verifyContentLoad(): {
+  loaded: boolean;
+  count: number;
+  sample?: ContentItem;
+  errors: string[];
+} {
+  const errors: string[] = [];
+  const allContent = getAllContent();
+
+  if (allContent.length === 0) {
+    errors.push("No content items loaded");
+  }
+
+  // Check for required fields
+  allContent.forEach((item, index) => {
+    if (!item.id) errors.push(`Item ${index} missing id`);
+    if (!item.canonicalLink) errors.push(`Item ${index} missing canonicalLink`);
+    if (!item.topicName) errors.push(`Item ${index} missing topicName`);
+    if (!item.tabs) errors.push(`Item ${index} missing tabs`);
+  });
+
+  return {
+    loaded: allContent.length > 0 && errors.length === 0,
+    count: allContent.length,
+    sample: allContent[0],
+    errors,
+  };
 }
