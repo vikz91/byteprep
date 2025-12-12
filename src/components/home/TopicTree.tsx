@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { Topic } from "@/types/topic";
@@ -16,6 +19,7 @@ import {
   Flame,
   Trophy,
 } from "lucide-react";
+import { getLastVisitedSection } from "@/lib/last-visited";
 
 interface TopicTreeProps {
   topicsByDifficulty: Map<string, Map<string, Topic[]>>;
@@ -26,12 +30,27 @@ export function TopicTree({
   topicsByDifficulty,
   difficultyOrder,
 }: TopicTreeProps) {
+  const [lastVisited, setLastVisited] = useState<{
+    difficulty: string;
+    sectionName: string;
+  } | null>(null);
+
+  useEffect(() => {
+    const visited = getLastVisitedSection();
+    if (visited) {
+      setLastVisited({
+        difficulty: visited.difficulty,
+        sectionName: visited.sectionName,
+      });
+    }
+  }, []);
+
   const getDifficultyConfig = (difficulty: string) => {
     switch (difficulty) {
       case "Easy":
         return {
           icon: TrendingUp,
-          bg: "bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950/30 dark:to-emerald-950/20",
+          bg: "bg-gradient-to-br from-green-100/60 to-emerald-100/60 dark:from-green-950/30 dark:to-emerald-950/20",
           border: "border-green-200 dark:border-green-800",
           badge:
             "bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-300",
@@ -42,7 +61,7 @@ export function TopicTree({
       case "Intermediate":
         return {
           icon: Target,
-          bg: "bg-gradient-to-br from-yellow-50 to-amber-50 dark:from-yellow-950/30 dark:to-amber-950/20",
+          bg: "bg-gradient-to-br from-yellow-100/60 to-amber-100/60 dark:from-yellow-950/30 dark:to-amber-950/20",
           border: "border-yellow-200 dark:border-yellow-800",
           badge:
             "bg-yellow-100 dark:bg-yellow-900/40 text-yellow-700 dark:text-yellow-300",
@@ -53,7 +72,7 @@ export function TopicTree({
       case "Hard":
         return {
           icon: Flame,
-          bg: "bg-gradient-to-br from-orange-50 to-red-50 dark:from-orange-950/30 dark:to-red-950/20",
+          bg: "bg-gradient-to-br from-orange-100/60 to-red-100/60 dark:from-orange-950/30 dark:to-red-950/20",
           border: "border-orange-200 dark:border-orange-800",
           badge:
             "bg-orange-100 dark:bg-orange-900/40 text-orange-700 dark:text-orange-300",
@@ -64,7 +83,7 @@ export function TopicTree({
       case "Tough":
         return {
           icon: Trophy,
-          bg: "bg-gradient-to-br from-red-50 to-rose-50 dark:from-red-950/30 dark:to-rose-950/20",
+          bg: "bg-gradient-to-br from-red-100/60 to-rose-100/60 dark:from-red-950/30 dark:to-rose-950/20",
           border: "border-red-200 dark:border-red-800",
           badge: "bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300",
           sectionBg: "bg-red-50/50 dark:bg-red-950/10",
@@ -151,17 +170,25 @@ export function TopicTree({
                   {Array.from(sections.entries()).map(
                     ([sectionName, topics]) => {
                       const firstTopicLink = getFirstTopicLink(topics);
+                      const isLastVisited =
+                        lastVisited &&
+                        lastVisited.difficulty === difficulty &&
+                        lastVisited.sectionName === sectionName;
                       return (
                         <Link
                           key={sectionName}
                           href={firstTopicLink}
                           className={cn(
-                            "group inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border text-xs font-medium transition-all",
+                            "group relative inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border text-xs font-medium transition-all",
                             "bg-background hover:shadow-sm",
                             config.sectionHover,
-                            config.border
+                            config.border,
+                            isLastVisited && "ring-1 ring-primary/30"
                           )}
                         >
+                          {isLastVisited && (
+                            <span className="absolute -left-1 top-1/2 -translate-y-1/2 w-1 h-1 rounded-full bg-primary animate-pulse" />
+                          )}
                           <BookOpen className="h-3 w-3 text-primary transition-colors shrink-0" />
                           <span className="group-hover:text-primary transition-colors truncate max-w-[120px]">
                             {sectionName}
