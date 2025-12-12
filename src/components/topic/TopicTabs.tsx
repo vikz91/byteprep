@@ -39,16 +39,48 @@ export function TopicTabs({ tabs }: TopicTabsProps) {
 
   const minSwipeDistance = 50;
 
+  // Check if touch target is within a code block (syntax highlighter or pre element)
+  const isCodeBlockInteraction = (target: EventTarget | null): boolean => {
+    if (!target || !(target instanceof Element)) return false;
+
+    // Check if target is within a code block, pre element, or syntax highlighter
+    const element = target as Element;
+    const isCodeElement =
+      element.tagName === "PRE" ||
+      element.tagName === "CODE" ||
+      element.closest("pre") !== null ||
+      element.closest("code") !== null ||
+      element.closest('[class*="syntax-highlighter"]') !== null ||
+      element.closest('[class*="prism"]') !== null;
+
+    return isCodeElement;
+  };
+
   const onTouchStart = (e: React.TouchEvent) => {
+    // Don't register swipe if touching a code block
+    if (isCodeBlockInteraction(e.target)) {
+      return;
+    }
     setTouchEnd(null);
     setTouchStart(e.targetTouches[0].clientX);
   };
 
   const onTouchMove = (e: React.TouchEvent) => {
+    // Don't register swipe if touching a code block
+    if (isCodeBlockInteraction(e.target)) {
+      return;
+    }
     setTouchEnd(e.targetTouches[0].clientX);
   };
 
-  const onTouchEnd = () => {
+  const onTouchEnd = (e: React.TouchEvent) => {
+    // Don't register swipe if touching a code block
+    if (isCodeBlockInteraction(e.target)) {
+      setTouchStart(null);
+      setTouchEnd(null);
+      return;
+    }
+
     if (!touchStart || !touchEnd) return;
 
     const distance = touchStart - touchEnd;
@@ -164,26 +196,31 @@ export function TopicTabs({ tabs }: TopicTabsProps) {
               <h3 className="font-semibold text-sm text-foreground mb-3">
                 Pseudocode
               </h3>
-              <div className="rounded-lg overflow-hidden border bg-card">
+              <div
+                className="rounded-lg overflow-hidden border bg-card"
+                data-pseudocode
+              >
                 <div className="bg-muted/50 px-4 py-2 border-b">
                   <span className="text-xs font-medium text-muted-foreground">
                     Pseudocode
                   </span>
                 </div>
-                <SyntaxHighlighter
-                  language="javascript"
-                  style={oneDark}
-                  customStyle={{
-                    margin: 0,
-                    padding: "1rem",
-                    fontSize: "0.875rem",
-                    lineHeight: "1.5",
-                  }}
-                  showLineNumbers
-                  wrapLines
-                >
-                  {tabs.pattern.pseudocode}
-                </SyntaxHighlighter>
+                <div data-syntax-highlighter>
+                  <SyntaxHighlighter
+                    language="javascript"
+                    style={oneDark}
+                    customStyle={{
+                      margin: 0,
+                      padding: "1rem",
+                      fontSize: "0.875rem",
+                      lineHeight: "1.5",
+                    }}
+                    showLineNumbers
+                    wrapLines
+                  >
+                    {tabs.pattern.pseudocode}
+                  </SyntaxHighlighter>
+                </div>
               </div>
             </div>
             {tabs.pattern.variants.length > 0 && (
@@ -265,7 +302,10 @@ export function TopicTabs({ tabs }: TopicTabsProps) {
             </div>
 
             {/* Code Block */}
-            <div className="rounded-lg overflow-hidden border bg-card">
+            <div
+              className="rounded-lg overflow-hidden border bg-card"
+              data-code-block
+            >
               <div className="bg-muted/50 px-4 py-2 border-b flex items-center justify-between">
                 <span className="text-xs font-medium text-muted-foreground">
                   {codeLanguage === "javascript" ? "JavaScript" : "TypeScript"}
@@ -274,22 +314,24 @@ export function TopicTabs({ tabs }: TopicTabsProps) {
                   {codeLanguage === "javascript" ? ".js" : ".ts"}
                 </span>
               </div>
-              <SyntaxHighlighter
-                language={codeLanguage}
-                style={oneDark}
-                customStyle={{
-                  margin: 0,
-                  padding: "1rem",
-                  fontSize: "0.875rem",
-                  lineHeight: "1.5",
-                }}
-                showLineNumbers
-                wrapLines
-              >
-                {codeLanguage === "javascript"
-                  ? tabs.code.javascript
-                  : tabs.code.typescript}
-              </SyntaxHighlighter>
+              <div data-syntax-highlighter>
+                <SyntaxHighlighter
+                  language={codeLanguage}
+                  style={oneDark}
+                  customStyle={{
+                    margin: 0,
+                    padding: "1rem",
+                    fontSize: "0.875rem",
+                    lineHeight: "1.5",
+                  }}
+                  showLineNumbers
+                  wrapLines
+                >
+                  {codeLanguage === "javascript"
+                    ? tabs.code.javascript
+                    : tabs.code.typescript}
+                </SyntaxHighlighter>
+              </div>
             </div>
 
             {/* Code Explanation */}

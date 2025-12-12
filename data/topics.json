@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "2c7d6f3a-7f3d-4b3a-9d4f-1a2b3c4d5e6f",
+    "pattern": "Two Sum Pattern",
+    "difficulty": "Easy",
+    "topicName": "Two Sum Pattern",
+    "canonicalLink": "/easy/arrays-hashing/two-sum-pattern",
+    "sectionName": "Arrays & Hashing",
+    "level": "Easy",
+    "tags": [
+      "arrays",
+      "hashmap",
+      "two-sum",
+      "pair-search",
+      "constant-time-lookup",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "9f1a9b2d-3a66-4d6b-9e2a-0f1b2c3d4e5f",
+    "pattern": "Sliding Window Intro",
+    "difficulty": "Easy",
+    "topicName": "Sliding Window Introduction",
+    "canonicalLink": "/easy/arrays-hashing/sliding-window-intro",
+    "sectionName": "Arrays & Hashing",
+    "level": "Easy",
+    "tags": [
+      "sliding-window",
+      "introductory-window",
+      "arrays",
+      "variable-window",
+      "window-technique",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6789-0abc-def123456789",
+    "pattern": "Prefix Sum Basics",
+    "difficulty": "Easy",
+    "topicName": "Prefix Sum Basics",
+    "canonicalLink": "/easy/arrays-hashing/prefix-sum-basics",
+    "sectionName": "Arrays & Hashing",
+    "level": "Easy",
+    "tags": [
+      "prefix-sum",
+      "cumulative-sum",
+      "range-queries",
+      "arrays",
+      "preprocessing",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "d1e2f3a4-b5c6-7890-1abc-def234567890",
+    "pattern": "Hashmap Frequency Patterns",
+    "difficulty": "Easy",
+    "topicName": "Hashmap Frequency Counting",
+    "canonicalLink": "/easy/arrays-hashing/hashmap-frequency",
+    "sectionName": "Arrays & Hashing",
+    "level": "Easy",
+    "tags": [
+      "hashmap",
+      "frequency-counter",
+      "frequency-map",
+      "counting",
+      "arrays",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "e2f3a4b5-c6d7-8901-2abc-def345678901",
+    "pattern": "Set Membership",
+    "difficulty": "Easy",
+    "topicName": "Set-based Membership Checks",
+    "canonicalLink": "/easy/arrays-hashing/set-membership",
+    "sectionName": "Arrays & Hashing",
+    "level": "Easy",
+    "tags": [
+      "set",
+      "membership-check",
+      "constant-lookup",
+      "arrays",
+      "uniques",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "abc12345-6789-4def-8123-4567890abcde",
+    "pattern": "Left–Right Pointer",
+    "difficulty": "Easy",
+    "topicName": "Left–Right Pointer Pattern",
+    "canonicalLink": "/easy/two-pointers/left-right",
+    "sectionName": "Two Pointers",
+    "level": "Easy",
+    "tags": [
+      "two-pointers",
+      "left-right",
+      "array-scanning",
+      "sorted-arrays",
+      "pointer-movement",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "0f1e2d3c-4b5a-6987-0abc-def567890123",
+    "pattern": "Fast–Slow Pointer",
+    "difficulty": "Easy",
+    "topicName": "Fast–Slow Pointer Pattern",
+    "canonicalLink": "/easy/two-pointers/fast-slow",
+    "sectionName": "Two Pointers",
+    "level": "Easy",
+    "tags": [
+      "fast-slow-pointer",
+      "cycle-detection",
+      "linked-lists",
+      "two-pointers",
+      "pointer-techniques"
+    ]
+  },
+  {
+    "id": "f9e8d7c6-b5a4-3c2d-1e0f-9a8b7c6d5e4f",
+    "pattern": "Deduplication",
+    "difficulty": "Easy",
+    "topicName": "Two-pointer Deduplication Patterns",
+    "canonicalLink": "/easy/two-pointers/deduplication",
+    "sectionName": "Two Pointers",
+    "level": "Easy",
+    "tags": [
+      "deduplication",
+      "two-pointers",
+      "sorted-arrays",
+      "in-place-removal",
+      "array-cleanup"
+    ]
+  },
+  {
+    "id": "4a1b27f1-1d5f-41bb-bd6e-2f65f37fe6a8",
+    "pattern": "Stack Validation",
+    "difficulty": "Easy",
+    "topicName": "Valid Parentheses Pattern",
+    "canonicalLink": "/easy/stack/valid-parentheses",
+    "sectionName": "Stack Basics",
+    "level": "Easy",
+    "tags": [
+      "stack",
+      "parentheses-validation",
+      "matching-pairs",
+      "string-processing",
+      "fundamentals"
+    ]
+  },
+  {
+    "id": "7a662a45-71d6-4a2c-bdf7-f9464b885daa",
+    "pattern": "Min Stack Idea",
+    "difficulty": "Easy",
+    "topicName": "Min Stack Concept",
+    "canonicalLink": "/easy/stack/min-stack",
+    "sectionName": "Stack Basics",
+    "level": "Easy",
+    "tags": [
+      "stack",
+      "min-stack",
+      "constant-time-min",
+      "auxiliary-stack",
+      "data-structure-design"
+    ]
+  },
+  {
+    "id": "e3d1fb61-fa64-4966-9631-d0ab2e58eaff",
+    "pattern": "Monotonic Stack Intro",
+    "difficulty": "Easy",
+    "topicName": "Monotonic Stack Introduction",
+    "canonicalLink": "/easy/stack/monotonic-intro",
+    "sectionName": "Stack Basics",
+    "level": "Easy",
+    "tags": [
+      "monotonic-stack",
+      "increasing-stack",
+      "decreasing-stack",
+      "next-greater-element",
+      "array-processing"
+    ]
+  },
+  {
+    "id": "c4d8a1f2-8333-4d1a-8700-d0b4f36b663c",
+    "pattern": "Anagram Pattern",
+    "difficulty": "Easy",
+    "topicName": "Anagram Checking Patterns",
+    "canonicalLink": "/easy/strings/anagram",
+    "sectionName": "Strings",
+    "level": "Easy",
+    "tags": [
+      "string",
+      "anagram",
+      "frequency-map",
+      "hashing",
+      "sorting-technique"
+    ]
+  },
+  {
+    "id": "f6a21d27-55f5-4dfd-a41a-599b8f8875e1",
+    "pattern": "Reversal Pattern",
+    "difficulty": "Easy",
+    "topicName": "String Reversal Patterns",
+    "canonicalLink": "/easy/strings/reversal",
+    "sectionName": "Strings",
+    "level": "Easy",
+    "tags": [
+      "string-reversal",
+      "in-place-reversal",
+      "two-pointers",
+      "string-processing"
+    ]
+  },
+  {
+    "id": "a198b383-558e-4b18-8bec-805849e3d022",
+    "pattern": "Character Frequency",
+    "difficulty": "Easy",
+    "topicName": "Character Frequency Counter",
+    "canonicalLink": "/easy/strings/frequency-counter",
+    "sectionName": "Strings",
+    "level": "Easy",
+    "tags": [
+      "frequency-counter",
+      "hashmap",
+      "string-processing",
+      "character-counting",
+      "pattern-basics"
+    ]
+  },
+  {
+    "id": "dbf65904-7106-40a0-8742-da14682131f6",
+    "pattern": "Interval Scheduling",
+    "difficulty": "Easy",
+    "topicName": "Interval Scheduling Basics",
+    "canonicalLink": "/easy/greedy/interval-scheduling",
+    "sectionName": "Greedy Intro",
+    "level": "Easy",
+    "tags": [
+      "greedy",
+      "interval-scheduling",
+      "sorting",
+      "activity-selection",
+      "optimization"
+    ]
+  },
+  {
+    "id": "a984ad83-8a1b-41e0-8d0d-83ae4e991a5d",
+    "pattern": "Smallest Elements",
+    "difficulty": "Easy",
+    "topicName": "Smallest Element Pick Strategies",
+    "canonicalLink": "/easy/greedy/smallest-picks",
+    "sectionName": "Greedy Intro",
+    "level": "Easy",
+    "tags": ["greedy", "selection", "min-heap", "sorting", "element-picking"]
+  },
+  {
+    "id": "d5eef39e-8d12-4ac6-9032-b75b83bd8e90",
+    "pattern": "Fixed Window",
+    "difficulty": "Intermediate",
+    "topicName": "Fixed Window Pattern",
+    "canonicalLink": "/intermediate/sliding-window/fixed-window",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "fixed-window",
+      "window-sum",
+      "range-processing",
+      "arrays",
+      "two-pointers"
+    ]
+  },
+  {
+    "id": "1b2a7d3e-e8bc-44b5-95ed-8bb0ba7f4167",
+    "pattern": "Variable Window",
+    "difficulty": "Intermediate",
+    "topicName": "Variable Window Pattern",
+    "canonicalLink": "/intermediate/sliding-window/variable-window",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "variable-window",
+      "expanding-contracting-window",
+      "two-pointers",
+      "substring-problems"
+    ]
+  },
+  {
+    "id": "74a2e8cd-2895-4ce3-85fb-2b9b3099a772",
+    "pattern": "Substring Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Longest Substring Without Repeating Characters",
+    "canonicalLink": "/intermediate/sliding-window/longest-substring-without-repeating",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "distinct-characters",
+      "substring",
+      "hashmap",
+      "two-pointers"
+    ]
+  },
+  {
+    "id": "fb0c1106-914b-4e10-b6fb-3fd782a82b2b",
+    "pattern": "Substring Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Longest Substring With At Most K Distinct Characters",
+    "canonicalLink": "/intermediate/sliding-window/longest-k-distinct",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "k-distinct",
+      "frequency-map",
+      "substring",
+      "two-pointers"
+    ]
+  },
+  {
+    "id": "b4cd791a-ad25-45ce-bb26-c7361e80ba23",
+    "pattern": "Substring Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Shortest Substring Containing All Characters",
+    "canonicalLink": "/intermediate/sliding-window/shortest-substring",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "minimum-window-substring",
+      "freq-map",
+      "substring",
+      "two-pointers"
+    ]
+  },
+  {
+    "id": "4aca46c3-149c-4c67-974d-d4c69f3d5bc5",
+    "pattern": "Substring Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Longest Repeating Character Replacement",
+    "canonicalLink": "/intermediate/sliding-window/repeating-replacement",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "replacement",
+      "max-frequency",
+      "substring",
+      "two-pointers"
+    ]
+  },
+  {
+    "id": "af6a4699-9d55-43e0-a1cf-88d1e1645a62",
+    "pattern": "Substring Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Fruits Into Baskets (2 Distinct Substring Variant)",
+    "canonicalLink": "/intermediate/sliding-window/fruits-into-baskets",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "k-distinct",
+      "two-baskets",
+      "substring-mapping",
+      "frequency-map"
+    ]
+  },
+  {
+    "id": "eaa4f608-852a-4e9b-b912-8bb35a2d5736",
+    "pattern": "Substring Patterns",
+    "difficulty": "Intermediate",
+    "topicName": "Longest Substring With At Most One Change",
+    "canonicalLink": "/intermediate/sliding-window/one-change",
+    "sectionName": "Sliding Window (Full Pattern)",
+    "level": "Intermediate",
+    "tags": [
+      "sliding-window",
+      "almost-palindrome",
+      "character-change",
+      "replacement-pattern",
+      "freq-map"
+    ]
+  },
+  {
+    "id": "2db9d676-ec62-4a34-9a87-89b6ebde4fa0",
+    "pattern": "Binary Search",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search on Sorted Arrays",
+    "canonicalLink": "/intermediate/binary-search/basic-sorted",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "sorted-array",
+      "divide-and-conquer",
+      "searching",
+      "monotonic"
+    ]
+  },
+  {
+    "id": "e10d7af4-a3d1-4e4d-914d-2d86149cef89",
+    "pattern": "Binary Search on Answer",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search on Answer (Parametric Search)",
+    "canonicalLink": "/intermediate/binary-search/bs-on-answer",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "bs-on-answer",
+      "parametric-search",
+      "monotonic-function",
+      "optimization"
+    ]
+  },
+  {
+    "id": "f1714e91-ef0b-465a-8eff-d862ea52ad0f",
+    "pattern": "Binary Search Rotated",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search in Rotated Sorted Array",
+    "canonicalLink": "/intermediate/binary-search/rotated-array",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "rotated-array",
+      "modified-binary-search",
+      "searching",
+      "monotonic-segments"
+    ]
+  },
+  {
+    "id": "1710d7cc-21c8-4c04-b090-641f9a98ca03",
+    "pattern": "Binary Search Boundaries",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Search on Boundaries (First/Last Occurrence)",
+    "canonicalLink": "/intermediate/binary-search/boundaries",
+    "sectionName": "Binary Search Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "binary-search",
+      "boundary-search",
+      "lower-bound",
+      "upper-bound",
+      "sorted-array"
+    ]
+  },
+  {
+    "id": "c7a06eb0-9a17-4f0b-9e5d-f0fa1e6b7f3e",
+    "pattern": "Tree DFS",
+    "difficulty": "Intermediate",
+    "topicName": "DFS Traversal (Preorder, Inorder, Postorder)",
+    "canonicalLink": "/intermediate/trees/dfs-traversal",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": [
+      "trees",
+      "dfs",
+      "preorder",
+      "inorder",
+      "postorder",
+      "recursion",
+      "depth-first"
+    ]
+  },
+  {
+    "id": "caa8ec8b-e1a6-4185-9cfc-b300bdfc375b",
+    "pattern": "Tree BFS",
+    "difficulty": "Intermediate",
+    "topicName": "BFS Traversal (Level Order)",
+    "canonicalLink": "/intermediate/trees/bfs-traversal",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": ["trees", "bfs", "level-order", "queue", "breadth-first"]
+  },
+  {
+    "id": "b7a70e51-2670-4e62-9c94-15e3e6801b1b",
+    "pattern": "Tree Depth & Height",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Tree Depth & Height",
+    "canonicalLink": "/intermediate/trees/depth-height",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": ["trees", "height", "depth", "dfs", "recursion", "tree-metrics"]
+  },
+  {
+    "id": "a0a593c3-33cb-4c57-9b81-62c3eb6e7b88",
+    "pattern": "Tree Path Sum",
+    "difficulty": "Intermediate",
+    "topicName": "Binary Tree Path Sum Basics",
+    "canonicalLink": "/intermediate/trees/path-sum",
+    "sectionName": "Trees (DFS/BFS)",
+    "level": "Intermediate",
+    "tags": ["trees", "path-sum", "dfs", "recursion", "backtracking"]
+  },
+  {
+    "id": "9f17796e-6ad4-4fc2-8a0c-089fbf9ab942",
+    "pattern": "Graph BFS",
+    "difficulty": "Intermediate",
+    "topicName": "BFS Shortest Path in Unweighted Graph",
+    "canonicalLink": "/intermediate/graphs/bfs-shortest-path",
+    "sectionName": "Graphs Intro",
+    "level": "Intermediate",
+    "tags": [
+      "graphs",
+      "bfs",
+      "shortest-path",
+      "unweighted-graph",
+      "queue",
+      "levels"
+    ]
+  },
+  {
+    "id": "e32af0a0-6a76-4e0e-b3c9-ee4cc8a261bc",
+    "pattern": "Graph DFS",
+    "difficulty": "Intermediate",
+    "topicName": "DFS Connected Components",
+    "canonicalLink": "/intermediate/graphs/dfs-connected-components",
+    "sectionName": "Graphs Intro",
+    "level": "Intermediate",
+    "tags": [
+      "graphs",
+      "dfs",
+      "connected-components",
+      "recursion",
+      "undirected-graph"
+    ]
+  },
+  {
+    "id": "cd693f06-df9e-4ce1-aa1f-3c4c6483c283",
+    "pattern": "Graph Adjacency List",
+    "difficulty": "Intermediate",
+    "topicName": "Adjacency List Construction & Patterns",
+    "canonicalLink": "/intermediate/graphs/adjacency-list",
+    "sectionName": "Graphs Intro",
+    "level": "Intermediate",
+    "tags": ["graphs", "adjacency-list", "graph-representation", "bfs", "dfs"]
+  },
+  {
+    "id": "e6cc7814-e1b6-4d59-9a9b-6f4dc5a3692d",
+    "pattern": "Heap Pattern",
+    "difficulty": "Intermediate",
+    "topicName": "K Largest Elements Using Heap",
+    "canonicalLink": "/intermediate/heap/k-largest",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": ["heap", "k-largest", "max-heap", "min-heap", "selection", "top-k"]
+  },
+  {
+    "id": "7262ce27-ad6e-4d9f-be87-4c0e0f578698",
+    "pattern": "Heap Pattern",
+    "difficulty": "Intermediate",
+    "topicName": "K Smallest Elements Using Heap",
+    "canonicalLink": "/intermediate/heap/k-smallest",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": ["heap", "k-smallest", "max-heap", "selection", "partial-sort"]
+  },
+  {
+    "id": "59e09df5-aa41-4d1f-b0f0-72b4c848f141",
+    "pattern": "Scheduling",
+    "difficulty": "Intermediate",
+    "topicName": "Priority Task Scheduling Using Heaps",
+    "canonicalLink": "/intermediate/heap/priority-scheduling",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "heap",
+      "priority-queue",
+      "task-scheduling",
+      "interval",
+      "greedy",
+      "cpu-tasks"
+    ]
+  },
+  {
+    "id": "a9e23890-aad6-4bf3-afb7-912d9c73b8f6",
+    "pattern": "Heap Merge",
+    "difficulty": "Intermediate",
+    "topicName": "Merge K Sorted Lists (Heap Pattern Extension)",
+    "canonicalLink": "/intermediate/heap/merge-k-sorted",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": ["heap", "merge-k", "priority-queue", "linked-list", "sorted-merge"]
+  },
+  {
+    "id": "4c8f4455-fd80-416b-9fa0-e5ae3f5c2dca",
+    "pattern": "Two Heaps",
+    "difficulty": "Intermediate",
+    "topicName": "Streaming Median (Two-Heap Pattern)",
+    "canonicalLink": "/intermediate/heap/streaming-median",
+    "sectionName": "Heap Patterns",
+    "level": "Intermediate",
+    "tags": [
+      "heap",
+      "two-heaps",
+      "median",
+      "priority-queue",
+      "stream-processing"
+    ]
+  },
+  {
+    "id": "b14c4f27-3b48-483a-9c6e-eac63da5c3ea",
+    "pattern": "Combinations",
+    "difficulty": "Hard",
+    "topicName": "Combination Generation (k-combinations)",
+    "canonicalLink": "/hard/backtracking/combinations",
+    "sectionName": "Backtracking Patterns",
+    "level": "Hard",
+    "tags": [
+      "backtracking",
+      "combinations",
+      "k-combinations",
+      "dfs-enumeration",
+      "combinatorics",
+      "search-space"
+    ]
+  },
+  {
+    "id": "6de879f2-dc69-45d8-9fd2-4bc0e7fe75b5",
+    "pattern": "Permutations",
+    "difficulty": "Hard",
+    "topicName": "Permutation Generation (all permutations)",
+    "canonicalLink": "/hard/backtracking/permutations",
+    "sectionName": "Backtracking Patterns",
+    "level": "Hard",
+    "tags": [
+      "backtracking",
+      "permutations",
+      "dfs-enumeration",
+      "swap-technique",
+      "factorial-complexity"
+    ]
+  },
+  {
+    "id": "6aa360c2-62ef-4484-a56a-25323d2eb5c3",
+    "pattern": "Subsets",
+    "difficulty": "Hard",
+    "topicName": "Subset Generation (Power Set)",
+    "canonicalLink": "/hard/backtracking/subsets",
+    "sectionName": "Backtracking Patterns",
+    "level": "Hard",
+    "tags": [
+      "backtracking",
+      "subsets",
+      "power-set",
+      "bitmasking",
+      "recursive-enumeration"
+    ]
+  },
+  {
+    "id": "0f5b9d18-4c3c-4b2f-9e5e-2abc1234f678",
+    "pattern": "Backtracking Optimizations",
+    "difficulty": "Hard",
+    "topicName": "Backtracking Optimizations & Techniques",
+    "canonicalLink": "/hard/backtracking/optimizations",
+    "sectionName": "Backtracking Patterns",
+    "level": "Hard",
+    "tags": [
+      "backtracking",
+      "pruning",
+      "memoization",
+      "branch-and-bound",
+      "search-optimization"
+    ]
+  },
+  {
+    "id": "4f0b7850-47c4-4f75-b363-da137e2e7f01",
+    "pattern": "1D DP",
+    "difficulty": "Hard",
+    "topicName": "Climbing Stairs (1D DP)",
+    "canonicalLink": "/hard/dp/climbing-stairs",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "1d-dp", "fibonacci", "stairs", "bottom-up", "memoization"]
+  },
+  {
+    "id": "5f9fa61f-f737-4760-8c0b-129d3ab1ff0c",
+    "pattern": "1D DP",
+    "difficulty": "Hard",
+    "topicName": "House Robber (1D DP)",
+    "canonicalLink": "/hard/dp/house-robber",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "1d-dp", "house-robber", "choose-or-skip", "bottom-up"]
+  },
+  {
+    "id": "ee6f13b9-84cd-46d2-9751-a47e4f72437f",
+    "pattern": "1D DP",
+    "difficulty": "Hard",
+    "topicName": "Coin Change (Min Coins)",
+    "canonicalLink": "/hard/dp/coin-change",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "coin-change", "unbounded-knapsack", "1d-dp", "minimization"]
+  },
+  {
+    "id": "b88994fc-34f1-4790-9c10-95dd0dcd7423",
+    "pattern": "Knapsack 0/1",
+    "difficulty": "Hard",
+    "topicName": "0/1 Knapsack (DP)",
+    "canonicalLink": "/hard/dp/knapsack-01",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "knapsack", "0-1-dp", "optimization", "subset"]
+  },
+  {
+    "id": "1ea5a606-fb75-4e18-8a29-8b148c2ddcd3",
+    "pattern": "Unbounded Knapsack",
+    "difficulty": "Hard",
+    "topicName": "Unbounded Knapsack (DP)",
+    "canonicalLink": "/hard/dp/unbounded-knapsack",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "unbounded-knapsack", "repetition", "1d-dp"]
+  },
+  {
+    "id": "0d7587ac-d0ea-4575-9df3-296d7d2c36a1",
+    "pattern": "2D DP",
+    "difficulty": "Hard",
+    "topicName": "Unique Paths (2D Grid DP)",
+    "canonicalLink": "/hard/dp/unique-paths",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "2d-dp", "grid", "combinatorics", "bottom-up"]
+  },
+  {
+    "id": "ffcb5073-8eb3-4c08-b949-e925adadbced",
+    "pattern": "2D DP",
+    "difficulty": "Hard",
+    "topicName": "Unique Paths With Obstacles",
+    "canonicalLink": "/hard/dp/unique-paths-obstacles",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "2d-dp", "grid", "obstacles", "bottom-up"]
+  },
+  {
+    "id": "bb374b0f-6c9a-46b3-98ed-d1f5c81e7266",
+    "pattern": "2D DP",
+    "difficulty": "Hard",
+    "topicName": "Minimum Path Sum",
+    "canonicalLink": "/hard/dp/minimum-path-sum",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "2d-dp", "min-cost-path", "grid", "bottom-up"]
+  },
+  {
+    "id": "9b7806e7-96a7-4bd4-aeb6-6bc802382199",
+    "pattern": "2D DP",
+    "difficulty": "Hard",
+    "topicName": "2D DP Table Transitions",
+    "canonicalLink": "/hard/dp/table-transitions",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "2d-dp", "transitions", "grid", "bottom-up"]
+  },
+  {
+    "id": "a51adf2c-2426-4fb1-a61b-8e8b4a406350",
+    "pattern": "String DP",
+    "difficulty": "Hard",
+    "topicName": "Edit Distance (Levenshtein Distance)",
+    "canonicalLink": "/hard/dp/edit-distance",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": [
+      "dp",
+      "string-dp",
+      "edit-distance",
+      "levenshtein",
+      "2d-dp",
+      "min-edit"
+    ]
+  },
+  {
+    "id": "f29e5a90-392d-49d4-9fe5-6edb4e7656d1",
+    "pattern": "String DP",
+    "difficulty": "Hard",
+    "topicName": "Longest Common Subsequence (LCS)",
+    "canonicalLink": "/hard/dp/lcs",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "string-dp", "lcs", "2d-dp", "subsequence"]
+  },
+  {
+    "id": "bc9b8da7-e0ac-4b23-90dd-0f3b8f32a2cf",
+    "pattern": "String DP",
+    "difficulty": "Hard",
+    "topicName": "Longest Palindromic Subsequence (LPS)",
+    "canonicalLink": "/hard/dp/lps",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "string-dp", "lps", "subsequence", "2d-dp"]
+  },
+  {
+    "id": "13fe8975-f0d6-42a7-a17b-6be40c2d1d72",
+    "pattern": "String DP",
+    "difficulty": "Hard",
+    "topicName": "Count Palindromic Substrings",
+    "canonicalLink": "/hard/dp/palindromic-substrings",
+    "sectionName": "Dynamic Programming (Core)",
+    "level": "Hard",
+    "tags": ["dp", "string-dp", "palindromes", "expand-center", "2d-dp"]
+  },
+  {
+    "id": "f6c4b2ac-3f3f-49d6-b03b-e4b1eb235a92",
+    "pattern": "Bitmask DP",
+    "difficulty": "Tough",
+    "topicName": "Bitmask DP (Subset-State DP)",
+    "canonicalLink": "/tough/advanced-dp/bitmask-dp",
+    "sectionName": "Advanced DP",
+    "level": "Tough",
+    "tags": [
+      "dp",
+      "bitmask-dp",
+      "subset-dp",
+      "state-compression",
+      "tsp",
+      "combinatorics"
+    ]
+  },
+  {
+    "id": "c2e4425a-f6a0-4cea-aefd-1af68633997b",
+    "pattern": "Tree DP",
+    "difficulty": "Tough",
+    "topicName": "DP on Trees (Tree-DP)",
+    "canonicalLink": "/tough/advanced-dp/tree-dp",
+    "sectionName": "Advanced DP",
+    "level": "Tough",
+    "tags": [
+      "dp",
+      "tree-dp",
+      "dfs",
+      "rooted-tree",
+      "subtree-computation",
+      "rerooting"
+    ]
+  },
+  {
+    "id": "0c640930-eecb-4bd7-93e1-f0660b8010c3",
+    "pattern": "Interval DP",
+    "difficulty": "Tough",
+    "topicName": "Interval DP (Range DP)",
+    "canonicalLink": "/tough/advanced-dp/interval-dp",
+    "sectionName": "Advanced DP",
+    "level": "Tough",
+    "tags": ["dp", "interval-dp", "range", "cutting", "knuth", "matrix-chain"]
+  },
+  {
+    "id": "1c9e4a8d-4b8b-4c71-a38f-900962d1dc06",
+    "pattern": "Fenwick Tree",
+    "difficulty": "Tough",
+    "topicName": "Fenwick Tree (Binary Indexed Tree) — Range Sum Query",
+    "canonicalLink": "/tough/segment-tree/fenwick-range-sum",
+    "sectionName": "Segment Tree & Fenwick Tree",
+    "level": "Tough",
+    "tags": [
+      "fenwick-tree",
+      "bit",
+      "binary-indexed-tree",
+      "range-sum",
+      "prefix-sum",
+      "logn"
+    ]
+  },
+  {
+    "id": "b9725351-42eb-4dee-8dd4-67ac61b67ccb",
+    "pattern": "Segment Tree",
+    "difficulty": "Tough",
+    "topicName": "Segment Tree — Range Sum Query / Point Update",
+    "canonicalLink": "/tough/segment-tree/basic-segment-tree",
+    "sectionName": "Segment Tree & Fenwick Tree",
+    "level": "Tough",
+    "tags": ["segment-tree", "range-sum", "tree", "divide-and-conquer", "logn"]
+  },
+  {
+    "id": "63fbac70-d178-44d3-bb91-0fc5a5f602e8",
+    "pattern": "Segment Tree (Lazy)",
+    "difficulty": "Tough",
+    "topicName": "Segment Tree with Lazy Propagation — Range Update / Range Query",
+    "canonicalLink": "/tough/segment-tree/lazy-propagation",
+    "sectionName": "Segment Tree & Fenwick Tree",
+    "level": "Tough",
+    "tags": [
+      "segment-tree",
+      "lazy-propagation",
+      "range-update",
+      "range-query",
+      "logn"
+    ]
+  },
+  {
+    "id": "d9f1e8b4-3f6a-4b8f-9d23-2c3c9a5a7a11",
+    "pattern": "N-Queens",
+    "difficulty": "Tough",
+    "topicName": "N-Queens (Place N queens so none attack each other)",
+    "canonicalLink": "/tough/backtracking/n-queens",
+    "sectionName": "Hard Backtracking",
+    "level": "Tough",
+    "tags": [
+      "n-queens",
+      "backtracking",
+      "bitmask",
+      "constraint-satisfaction",
+      "dfs"
+    ]
+  },
+  {
+    "id": "f2b8d8c3-8ce6-4fb9-9e77-e4b1e9d9b222",
+    "pattern": "Sudoku Solver",
+    "difficulty": "Tough",
+    "topicName": "Sudoku Solver (Backtracking + Constraint Propagation)",
+    "canonicalLink": "/tough/backtracking/sudoku-solver",
+    "sectionName": "Hard Backtracking",
+    "level": "Tough",
+    "tags": [
+      "sudoku-solver",
+      "backtracking",
+      "constraint-satisfaction",
+      "dfs",
+      "bitmask",
+      "mrv-heuristic"
+    ]
+  },
+  {
+    "id": "b3d7e7a1-56d7-4c9f-8a35-5b7efb8d4c33",
+    "pattern": "Advanced Pruning",
+    "difficulty": "Tough",
+    "topicName": "Advanced Pruning Techniques for Backtracking",
+    "canonicalLink": "/tough/backtracking/advanced-pruning",
+    "sectionName": "Hard Backtracking",
+    "level": "Tough",
+    "tags": [
+      "pruning",
+      "constraint-propagation",
+      "mrv-heuristic",
+      "forward-checking",
+      "dancing-links",
+      "branch-and-bound"
+    ]
+  },
+  {
+    "id": "52d76b11-2147-4e24-9ce8-873b7c22000a",
+    "pattern": "Union-Find",
+    "difficulty": "Tough",
+    "topicName": "Union–Find Advanced Applications",
+    "canonicalLink": "/tough/graphs/union-find-advanced",
+    "sectionName": "Advanced Graphs",
+    "level": "Tough",
+    "tags": [
+      "union-find",
+      "disjoint-set",
+      "path-compression",
+      "union-by-rank",
+      "cycle-detection",
+      "mst",
+      "kruskal"
+    ]
+  },
+  {
+    "id": "a7f1c181-1d7e-417b-b916-cb3c2d52c800",
+    "pattern": "Tarjan Algorithms",
+    "difficulty": "Tough",
+    "topicName": "Bridges in Graph (Tarjan’s Algorithm)",
+    "canonicalLink": "/tough/graphs/tarjan-bridges",
+    "sectionName": "Advanced Graphs",
+    "level": "Tough",
+    "tags": ["tarjan", "bridges", "low-link", "dfs", "graph", "cut-edge"]
+  },
+  {
+    "id": "b79a0183-f241-44f3-aff0-1aca9d3d4f1b",
+    "pattern": "Tarjan Algorithms",
+    "difficulty": "Tough",
+    "topicName": "Articulation Points (Tarjan’s Algorithm)",
+    "canonicalLink": "/tough/graphs/tarjan-articulation",
+    "sectionName": "Advanced Graphs",
+    "level": "Tough",
+    "tags": [
+      "tarjan",
+      "articulation-points",
+      "cut-vertex",
+      "low-link",
+      "dfs",
+      "graph"
+    ]
+  },
+  {
+    "id": "c3f6b4e9-3b22-4b24-8f7e-675c78178369",
+    "pattern": "Trie",
+    "difficulty": "Hard",
+    "topicName": "Trie Insert / Search / Prefix Matching",
+    "canonicalLink": "/hard/tries/basic-trie",
+    "sectionName": "Tries",
+    "level": "Hard",
+    "tags": [
+      "trie",
+      "prefix-tree",
+      "insert",
+      "search",
+      "starts-with",
+      "string-structure"
+    ]
+  },
+  {
+    "id": "6ff7d340-1fc6-4b69-8427-a7b951ee12c1",
+    "pattern": "Trie",
+    "difficulty": "Hard",
+    "topicName": "Word Break Using Trie",
+    "canonicalLink": "/hard/tries/word-break",
+    "sectionName": "Tries",
+    "level": "Hard",
+    "tags": ["trie", "word-break", "dp", "string-dp", "prefix-tree"]
+  }
+]

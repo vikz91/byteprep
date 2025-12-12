@@ -36,16 +36,8 @@ function loadContent(): ContentItem[] {
 
     try {
       const filePath = join(process.cwd(), "data", "content.ndjson");
-      console.log(`[loadContent] Attempting to load from: ${filePath}`);
-
       const fileContent = readFileSync(filePath, "utf-8");
-      console.log({ fileContent });
-      console.log(
-        `[loadContent] File read successfully, size: ${fileContent.length} bytes`
-      );
-
       const lines = fileContent.split("\n").filter((line) => line.trim());
-      console.log(`[loadContent] Found ${lines.length} non-empty lines`);
 
       if (lines.length === 0) {
         console.warn("[loadContent] WARNING: No lines found in file!");
@@ -83,22 +75,6 @@ function loadContent(): ContentItem[] {
       console.log(
         `[loadContent] Successfully loaded ${contentCache.length} content items`
       );
-
-      // Log sample of loaded content for verification
-      if (contentCache.length > 0) {
-        const sample = contentCache[0];
-        console.log(`[loadContent] Sample content item:`, {
-          id: sample.id,
-          pattern: sample.pattern,
-          difficulty: sample.difficulty,
-          canonicalLink: sample.canonicalLink,
-          sectionName: sample.sectionName,
-        });
-      } else {
-        console.error(
-          "[loadContent] ERROR: Parsed 0 items from file! Check file format."
-        );
-      }
     } catch (error) {
       console.error("[loadContent] Error loading content.ndjson:", error);
       if (error instanceof Error) {
@@ -133,24 +109,27 @@ export interface IDifficltyTopicMap {
 function loadTopics(): IDifficltyTopicMap {
   if (!topicsCache) {
     try {
-      const dataDir = join(process.cwd(), "data", "topics");
+      const filePath = join(process.cwd(), "data", "topics.json");
+      const fileContent = readFileSync(filePath, "utf-8");
+      const allTopics = JSON.parse(fileContent) as Topic[];
+
+      // Group topics by difficulty
       topicsCache = {
-        Easy: JSON.parse(
-          readFileSync(join(dataDir, "easy.json"), "utf-8")
-        ) as Topic[],
-        Intermediate: JSON.parse(
-          readFileSync(join(dataDir, "intermediate.json"), "utf-8")
-        ) as Topic[],
-        Hard: JSON.parse(
-          readFileSync(join(dataDir, "hard.json"), "utf-8")
-        ) as Topic[],
-        Tough: JSON.parse(
-          readFileSync(join(dataDir, "tough.json"), "utf-8")
-        ) as Topic[],
+        Easy: allTopics.filter((topic) => topic.difficulty === "Easy"),
+        Intermediate: allTopics.filter(
+          (topic) => topic.difficulty === "Intermediate"
+        ),
+        Hard: allTopics.filter((topic) => topic.difficulty === "Hard"),
+        Tough: allTopics.filter((topic) => topic.difficulty === "Tough"),
       };
-      console.log("Loaded topics from all difficulty files");
     } catch (error) {
-      console.error("Error loading topics:", error);
+      console.error("[loadTopics] Error loading topics.json:", error);
+      if (error instanceof Error) {
+        console.error("[loadTopics] Error details:", {
+          message: error.message,
+          stack: error.stack,
+        });
+      }
       topicsCache = {
         Easy: [],
         Intermediate: [],
@@ -158,6 +137,10 @@ function loadTopics(): IDifficltyTopicMap {
         Tough: [],
       };
     }
+  } else {
+    console.log(
+      `[loadTopics] Using cached topics (Easy=${topicsCache.Easy.length}, Intermediate=${topicsCache.Intermediate.length}, Hard=${topicsCache.Hard.length}, Tough=${topicsCache.Tough.length})`
+    );
   }
   return topicsCache;
 }
@@ -198,28 +181,9 @@ export function getContentByCanonicalLink(
   canonicalLink: string
 ): ContentItem | null {
   const allContent = getAllContent();
-  console.log(
-    `[getContentByCanonicalLink] Searching for: ${canonicalLink}, Total items: ${allContent.length}`
-  );
-
   const result = allContent.find(
     (item) => item.canonicalLink === canonicalLink
   );
-
-  if (!result) {
-    console.log(`[getContentByCanonicalLink] Not found: ${canonicalLink}`);
-    // Log first few canonical links for debugging
-    if (allContent.length > 0) {
-      console.log(
-        `[getContentByCanonicalLink] Sample available links:`,
-        allContent.slice(0, 5).map((item) => item.canonicalLink)
-      );
-    }
-  } else {
-    console.log(
-      `[getContentByCanonicalLink] Found: ${result.topicName} (${result.id})`
-    );
-  }
 
   return result || null;
 }
@@ -234,10 +198,6 @@ export function getContentByPath(
 ): ContentItem | null {
   const normalizedDifficulty = difficulty.toLowerCase();
   const canonicalLink = `/${normalizedDifficulty}/${sectionSlug}/${patternSlug}`;
-  console.log(
-    `[getContentByPath] Input: difficulty="${difficulty}", section="${sectionSlug}", pattern="${patternSlug}"`
-  );
-  console.log(`[getContentByPath] Constructed canonicalLink: ${canonicalLink}`);
   return getContentByCanonicalLink(canonicalLink);
 }
 
