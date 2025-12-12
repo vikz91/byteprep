@@ -19,7 +19,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
 
   // Get content by path (uses canonical link format)
   const content = getContentByPath(difficulty, section, pattern);
-  console.log({ content });
+
   // If content not found, return 404
   if (!content) {
     notFound();
@@ -52,20 +52,26 @@ export default async function TopicPage({ params }: TopicPageProps) {
     : null;
 
   return (
-    <div className="h-screen flex flex-col bg-background overflow-hidden pb-16">
+    <div className="min-h-screen flex flex-col bg-background overflow-hidden pb-16">
       {/* Header */}
-      <header className="border-b p-4 bg-background shrink-0">
-        <div className="max-w-2xl mx-auto">
-          <div className="text-sm text-muted-foreground mb-1">
-            {content.sectionName} • {content.difficulty}
+      <header className="border-b bg-card/50 backdrop-blur supports-[backdrop-filter]:bg-card/80 shrink-0 sticky top-0 z-10">
+        <div className="max-w-4xl mx-auto px-4 py-4 md:py-5">
+          <div className="flex items-center gap-2 text-xs md:text-sm text-muted-foreground mb-2">
+            <span className="font-medium">{content.sectionName}</span>
+            <span>•</span>
+            <span className="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-medium">
+              {content.difficulty}
+            </span>
           </div>
-          <h1 className="text-xl font-bold">{content.topicName}</h1>
+          <h1 className="text-xl md:text-2xl font-bold text-foreground leading-tight">
+            {content.topicName}
+          </h1>
         </div>
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 overflow-hidden min-h-0">
-        <div className="h-full max-w-2xl mx-auto">
+      <main className="flex-1 overflow-hidden min-h-0 bg-muted/20">
+        <div className="h-full max-w-4xl mx-auto bg-background border-x">
           <TopicTabs tabs={content.tabs} />
         </div>
       </main>
