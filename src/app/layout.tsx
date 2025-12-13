@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Footer } from "@/components/layout/Footer";
+import { Auth0Provider } from "@auth0/nextjs-auth0/client";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,8 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("http://localhost:3000"),
   title: {
-    default: "bytePrep - DSA Micro-Learning",
+    default: "bytePrepMe - DSA Micro-Learning",
     template: "%s | bytePrep",
   },
   description:
@@ -90,8 +92,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
       >
-        <div className="flex-1">{children}</div>
-        <Footer />
+        <div className="flex-1">
+          <Auth0Provider>{children}</Auth0Provider>
+          <Footer />
+        </div>
       </body>
     </html>
   );

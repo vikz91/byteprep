@@ -5,7 +5,7 @@ import { HomeStructuredData } from "@/components/seo/HomeStructuredData";
 
 const DIFFICULTY_ORDER = ["Easy", "Intermediate", "Hard", "Tough"];
 
-export default function Home() {
+export default async function Home() {
   // Server-side data fetching
   const topicsByDifficulty = getTopicsByDifficultyAndSection();
 
@@ -17,7 +17,6 @@ export default function Home() {
           <div className="text-center mb-6 mt-4">
             <Logo size="lg" />
           </div>
-
           <TopicTree
             topicsByDifficulty={topicsByDifficulty}
             difficultyOrder={DIFFICULTY_ORDER}
